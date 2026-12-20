@@ -1,0 +1,10 @@
+{
+  "name": "KR Land Development LLC",
+  "description": "KR Land Development LLC | De Leon Springs & Volusia County, FL\n385 Dawson Brown Road (P.O. Box 297), De Leon Springs, FL 32130 · (386) 566-1273 · Est. 2023\nLand Clearing • Forestry Mulching • Excavation & Ponds • Site Prep & Driveways",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
